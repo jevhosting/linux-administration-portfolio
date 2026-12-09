@@ -23,3 +23,8 @@ This lab focuses on inspecting and documenting Linux network configurations on U
 
 - [Ubuntu Network Information](ubuntu-network-information.pdf)
 - [CentOS Network Information](centos-network-information.pdf)
+
+## Bash Scripts
+
+- [networkinfo.sh](networkinfo.sh): Displays network interfaces, IP addresses, routing information, and DNS settings. It also saves the information to a report file.
+- [network-troubleshooting.sh](network-troubleshooting.sh): Provides an interactive menu for troubleshooting connectivity, static IP configuration, DNS problems, and network routes on Ubuntu and CentOS.
